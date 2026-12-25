@@ -1,0 +1,189 @@
+{
+  "version": 2,
+  "updatedAt": 1735000000000,
+  "events": [
+    {
+      "id": "evt-academy-tour",
+      "slug": "academy-tour",
+      "name": "AirAsia Academy Tour — ต้อนรับคณะดูงาน ✈️",
+      "subtitle": "เก็บภาพที่ระลึกสุดเท่จากการเยี่ยมชมอคาเดมี่ แล้วแชร์ลงโซเชียลกันเลย!",
+      "dateText": "Academy Campus Visit",
+      "themeColor": "#DC2626",
+      "isActive": true,
+      "activeTemplateIds": [
+        "tpl-academy-red-3",
+        "tpl-sky-strip-3",
+        "tpl-campus-duo-2"
+      ],
+      "welcomeMessage": "เลือกจำนวนช็อตและกรอบที่ชอบ ถ่ายภาพกับเพื่อนๆ แล้วตกแต่งได้เลย!",
+      "hashtag": "#AirAsiaAcademyTour",
+      "createdAt": 1735000000000
+    },
+    {
+      "id": "evt-retirement",
+      "slug": "happy-retirement",
+      "name": "งานมุทิตาจิต & เกษียณอายุงานประจำปี 💐",
+      "subtitle": "ร่วมถ่ายภาพและเขียนคำอวยพรแทนความผูกพันและคำขอบคุณจากใจ",
+      "dateText": "Farewell & Appreciation Day",
+      "themeColor": "#B45309",
+      "isActive": true,
+      "activeTemplateIds": [
+        "tpl-retirement-1",
+        "tpl-sky-strip-3",
+        "tpl-celebration-3"
+      ],
+      "welcomeMessage": "ถ่ายภาพที่ระลึก เขียนข้อความอวยพรด้วยลายมือ แล้วเซฟเก็บไว้ได้เลย",
+      "hashtag": "#HappyRetirement",
+      "createdAt": 1735000005000
+    },
+    {
+      "id": "evt-team-party",
+      "slug": "team-celebration",
+      "name": "Academy Townhall & Celebration 🎉",
+      "subtitle": "ปาร์ตี้ฉลองความสำเร็จของพวกเราชาวอคาเดมี่!",
+      "dateText": "Staff Appreciation Event",
+      "themeColor": "#2563EB",
+      "isActive": true,
+      "activeTemplateIds": [
+        "tpl-celebration-3",
+        "tpl-academy-red-3",
+        "tpl-campus-duo-2"
+      ],
+      "welcomeMessage": "รวมแก๊งถ่ายรูป แต่งสติกเกอร์มันส์ๆ เก็บโมเมนต์ประทับใจ!",
+      "hashtag": "#OneTeamCelebration",
+      "createdAt": 1735000008000
+    }
+  ],
+  "templates": [
+    {
+      "id": "tpl-academy-red-3",
+      "name": "AirAsia Academy Pass (3 ช็อต)",
+      "shotCount": 3,
+      "mode": "builder",
+      "layoutStyle": "rounded",
+      "background": {
+        "type": "gradient",
+        "color1": "#FFFFFF",
+        "color2": "#FEE2E2",
+        "pattern": "grid",
+        "patternColor": "rgba(220, 38, 38, 0.08)"
+      },
+      "slotBorderWidth": 10,
+      "slotBorderColor": "#FFFFFF",
+      "slotShadow": true,
+      "cornerAccent": "tech-corners",
+      "accentColor": "#DC2626",
+      "headerText": "ACADEMY EXPERIENCE TOUR",
+      "titleText": "AirAsia Tour ✈️",
+      "subtitleText": "Welcome Future Aviation Talents",
+      "footerText": "#AirAsiaAcademy #CampusVisit",
+      "textColor": "#991B1B",
+      "fontFamily": "Prompt",
+      "createdAt": 1735000000000
+    },
+    {
+      "id": "tpl-sky-strip-3",
+      "name": "Sky Boarding Strip (3 ช็อต ตู้ฟิล์ม)",
+      "shotCount": 3,
+      "mode": "builder",
+      "layoutStyle": "filmstrip",
+      "background": {
+        "type": "gradient",
+        "color1": "#F0F9FF",
+        "color2": "#DBEAFE",
+        "pattern": "dots",
+        "patternColor": "rgba(37, 99, 235, 0.12)"
+      },
+      "slotBorderWidth": 14,
+      "slotBorderColor": "#0F172A",
+      "slotShadow": true,
+      "cornerAccent": "modern-frame",
+      "accentColor": "#1D4ED8",
+      "headerText": "OPEN HOUSE & STUDY VISIT",
+      "titleText": "Academy Open Day",
+      "subtitleText": "เก็บทุกแรงบันดาลใจจากการมาดูงานวันนี้",
+      "footerText": "ACADEMY CAMPUS • BANGKOK",
+      "textColor": "#1E3A8A",
+      "fontFamily": "Prompt",
+      "createdAt": 1735000001000
+    },
+    {
+      "id": "tpl-campus-duo-2",
+      "name": "Buddy Tour Snap (2 ช็อต)",
+      "shotCount": 2,
+      "mode": "builder",
+      "layoutStyle": "tilted",
+      "background": {
+        "type": "gradient",
+        "color1": "#F8FAFC",
+        "color2": "#E2E8F0",
+        "pattern": "diagonal",
+        "patternColor": "rgba(15, 23, 42, 0.05)"
+      },
+      "slotBorderWidth": 14,
+      "slotBorderColor": "#FFFFFF",
+      "slotShadow": true,
+      "cornerAccent": "tech-corners",
+      "accentColor": "#0F172A",
+      "headerText": "GREAT MEMORIES TOGETHER",
+      "titleText": "Academy Visit 🎓",
+      "subtitleText": "สนุกได้ความรู้ พร้อมบินสู่เป้าหมาย!",
+      "footerText": "#AcademyTour #FutureReady",
+      "textColor": "#0F172A",
+      "fontFamily": "Itim",
+      "createdAt": 1735000002000
+    },
+    {
+      "id": "tpl-retirement-1",
+      "name": "Warm Appreciation (1 ช็อต เกษียณ/มุทิตาจิต)",
+      "shotCount": 1,
+      "mode": "builder",
+      "layoutStyle": "polaroid",
+      "background": {
+        "type": "gradient",
+        "color1": "#FDFBF7",
+        "color2": "#F5EBE0",
+        "pattern": "stars",
+        "patternColor": "rgba(180, 83, 9, 0.10)"
+      },
+      "slotBorderWidth": 18,
+      "slotBorderColor": "#FFFFFF",
+      "slotShadow": true,
+      "cornerAccent": "gold-line",
+      "accentColor": "#B45309",
+      "headerText": "HAPPY RETIREMENT",
+      "titleText": "ด้วยรักและคำขอบคุณ",
+      "subtitleText": "ความทรงจำแสนอบอุ่นของครอบครัวเราตลอดไป",
+      "footerText": "#ProudOfYou #HappyRetirement",
+      "textColor": "#78350F",
+      "fontFamily": "Prompt",
+      "createdAt": 1735000003000
+    },
+    {
+      "id": "tpl-celebration-3",
+      "name": "Team Celebration Night (3 ช็อต)",
+      "shotCount": 3,
+      "mode": "builder",
+      "layoutStyle": "rounded",
+      "background": {
+        "type": "gradient",
+        "color1": "#0F172A",
+        "color2": "#1E293B",
+        "pattern": "stars",
+        "patternColor": "rgba(250, 204, 21, 0.16)"
+      },
+      "slotBorderWidth": 6,
+      "slotBorderColor": "#FACC15",
+      "slotShadow": false,
+      "cornerAccent": "sparkles",
+      "accentColor": "#FACC15",
+      "headerText": "INTERNAL CELEBRATION",
+      "titleText": "ONE TEAM PARTY! 🎉",
+      "subtitleText": "ฉลองความสำเร็จไปด้วยกัน",
+      "footerText": "#OneTeam #AcademyCelebration",
+      "textColor": "#FEF9C3",
+      "fontFamily": "Prompt",
+      "createdAt": 1735000004000
+    }
+  ]
+}
